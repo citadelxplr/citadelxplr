@@ -8,8 +8,9 @@ ________________________
 ________________________
 
 - INTRO ::
-- 🌸: I go by Johnny/Rick/Bug
-- my pronouns are he/him
+- 🌸: I go by Johnny/Morty
+- Morty fictkin
+- genderfluid - any pronouns
 - 💬: I speak ::
 - 🍡: Polish (native)
 - 🍧: English (fluently ??)
